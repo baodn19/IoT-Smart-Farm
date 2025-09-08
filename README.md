@@ -1,2 +1,2 @@
-# IoT-Smart-Farm
-An IoT module that can measure the temperature, humidity of the air and soil. The data is then sent to the mobile apps on the phone for monitoring.
+# Credits:
+My project is based on the kit by BanLinhKien.vn. Link to the product: https://banlinhkien.com/bo-kit-hoc-tap-esp32-iot-co-ban-blk-p38420583.html
